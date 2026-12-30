@@ -1,0 +1,6 @@
+{
+  "name": "ClearWave Studio",
+  "description": "In-browser audio and video background noise cancellation studio with real-time spectral processing and clean export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
